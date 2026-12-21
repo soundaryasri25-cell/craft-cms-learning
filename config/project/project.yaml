@@ -1,0 +1,75 @@
+dateModified: 1797576098
+email:
+  fromEmail: soundaryasri25@gmail.com
+  fromName: 'craft cms'
+  transportType: craft\mail\transportadapters\Sendmail
+fs:
+  blogImg1:
+    hasUrls: true
+    name: 'Blog Img1'
+    settings:
+      path: '@weroot/uploads'
+    type: craft\fs\Local
+    url: '@web/uploads'
+  blogImg2:
+    hasUrls: true
+    name: 'Blog Img2'
+    settings:
+      path: '@webroot/uploads'
+    type: craft\fs\Local
+    url: '@web/uploads'
+  homeFiles:
+    hasUrls: true
+    name: 'Home Files'
+    settings:
+      path: '@webroot/uploads'
+    type: craft\fs\Local
+    url: '@web/uploads'
+meta:
+  __names__:
+    1a15ab8d-6723-49c6-8cb0-15a98dc3aae3: 'Blog Cards' # Blog Cards
+    3a6181d0-edd8-4848-9586-7ab687697957: 'Hero Description' # Hero Description
+    5acc0197-a968-492d-b06d-017bf9ff3a91: 'Public Schema' # Public Schema
+    5f6b6297-9cfb-467d-9751-84eef2beece0: Blog # Blog
+    6d40e656-cfca-4186-b390-5f964f800d34: 'Button Text' # Button Text
+    7c9c5810-9952-4359-8564-175a86a72c4c: 'Hero Image' # Hero Image
+    7d2e84fb-c60b-4638-b4a0-8ee2faa9fee7: 'Hero Module' # Hero Module
+    8ca4fae2-4550-4856-b087-d035dcb4e6ae: 'Home Images' # Home Images
+    017ecacb-8856-482e-83ea-8cf778f2a101: 'Blog Cards' # Blog Cards
+    55f78851-3d13-4793-b8c1-7f8b9ab29c74: 'Blog Images' # Blog Images
+    65c38b8f-f555-44d9-9133-2d6b2466cde0: 'Blog Con3' # Blog Con3
+    70ac23b5-db49-48ef-aa8e-1249fa5ec914: Home # Home
+    198d4dc9-674e-4b54-8c24-94432f480d04: 'About Button Text' # About Button Text
+    429b0208-969f-4a26-8cc3-ff0ddaccae8e: 'craft cms' # craft cms
+    759c9e30-04eb-4fb5-b3b2-2e7f762d4073: 'Blog Image2' # Blog Image2
+    762ce2e0-7854-40bd-946a-2eaa8762bd91: homepage # homepage
+    590797ba-24a9-41f2-b8ef-866c6ac7758d: 'About Heading' # About Heading
+    7464731b-c088-4e11-8f00-f1f97cb41a2a: 'About Button Url' # About Button Url
+    07819316-a105-4d94-97b9-0479b0f5fdb5: 'Blog Img2' # Blog Img2
+    a9f004bf-ab05-47d1-8f24-30ff9d8d551b: 'Button URL' # Button URL
+    aa619b19-95f7-4c9b-bbc8-f494278e4958: 'Blog Con2' # Blog Con2
+    afd07f91-79c7-4516-82ec-63b6c702f3bd: 'Blog Con1' # Blog Con1
+    b87596bb-3de0-418d-a114-db59df5c62bc: 'Home Image' # Home Image
+    ba7a1d38-0aa5-4d23-a562-13a79fd1fd0b: 'craft cms' # craft cms
+    ba8a16a2-5157-4cbf-9fc4-26dd1e734205: Blog # Blog
+    e5725043-6dcc-4979-baaf-396b85d1948e: 'Page Module' # Page Module
+    eb8b409c-c199-478f-bb3b-1c711d309393: 'Blog Heading' # Blog Heading
+    edb44a14-21f4-437a-97d3-2ecb27ce140c: 'Hero Heading' # Hero Heading
+    ee84a6df-bccf-43c5-839e-2be9f8fb1b86: 'About Module' # About Module
+    eeb1f51d-6061-478a-beae-2c7769c02b12: 'About Image' # About Image
+    f049ca98-9534-41de-a067-8a2771eceb27: 'About Description' # About Description
+    f673a9a9-7a1b-415a-b909-10dd84b71f2d: 'Home Heading' # Home Heading
+    fff4cf71-f987-485a-9a3f-597c65e8068c: 'Blog Img1' # Blog Img1
+system:
+  edition: solo
+  live: true
+  name: 'craft cms'
+  schemaVersion: 5.12.0.2
+  timeZone: America/Los_Angeles
+users:
+  allowPublicRegistration: false
+  defaultGroup: null
+  photoSubpath: null
+  photoVolumeUid: null
+  require2fa: false
+  requireEmailVerification: true

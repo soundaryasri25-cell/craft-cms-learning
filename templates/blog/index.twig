@@ -1,0 +1,83 @@
+{% set entry = craft.entries.section('blog').one() %}
+{% set blogCards = craft.entries.section('blogCards').limit(9).all() %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ entry ? (entry.blogHeading ?: entry.title) : 'Blog' }}</title>
+    <link rel="stylesheet" href="/css/app.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <section class="page-container">
+        {% if entry %}
+            <h1 class="heading-page mb-6">
+                {{ entry.blogHeading ?: entry.title }}
+            </h1>
+        {% endif %}
+
+        {% if blogCards|length %}
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {% for card in blogCards %}
+                    {% set cardImage = card.blogImages.one() %}
+                    {% set cardImages2 = card.blogImage2.all() %}
+                    <article class="card w-full h-full">
+                        {% if cardImage or cardImages2|length or card.blogCon3 %}
+                            <div class="card-media">
+                                {% if cardImage %}
+                                    <img src="{{ cardImage.url }}"
+                                         alt="{{ cardImage.alt ?? cardImage.title }}"
+                                         class="card-media__img">
+                                {% endif %}
+                                {% if cardImages2|length %}
+                                    <div class="relative z-10 w-full h-full flex items-center justify-center pointer-events-none">
+                                        <div class="w-full h-10 flex items-center justify-center gap-4">
+                                            {% for img2 in cardImages2 %}
+                                                <img src="{{ img2.url }}"
+                                                     alt="{{ img2.alt ?? img2.title }}"
+                                                     class="h-full w-auto object-contain">
+                                            {% endfor %}
+                                        </div>
+                                    </div>
+                                {% endif %}
+                                {% if card.blogCon3 %}
+                                    <span class="card-badge absolute bottom-5 right-3 z-10 pointer-events-none">
+                                        {{ card.blogCon3 }}
+                                    </span>
+                                {% endif %}
+                            </div>
+                        {% endif %}
+
+                        <div class="px-6 pt-12 md:pt-16 pb-6 flex flex-col justify-between gap-4 flex-1">
+                            <h2 class="heading-card">
+                                {{ card.blogCon1 ?: card.title }}
+                            </h2>
+                            <div class="flex flex-col gap-3">
+                                <hr class="card-divider">
+                                {% if card.blogCon2 %}
+                                    <div class="card-action">
+                                        <p class="text-center">{{ card.blogCon2 }}</p>
+                                        <svg class="icon-arrow" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                            <path d="M1.5 6H10.5M10.5 6L6.5 2M10.5 6L6.5 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </div>
+                                {% endif %}
+                            </div>
+                        </div>
+                    </article>
+                {% endfor %}
+            </div>
+
+            <div class="w-full mt-6 flex items-center justify-center gap-6">
+                <button type="button" class="btn-primary w-56 max-w-full h-12 px-12 py-2 gap-4 whitespace-nowrap">
+                    Load More Articles
+                </button>
+            </div>
+        {% else %}
+            <p class="text-gray-600">No blog cards found. Add entries under Entries → Blog Cards in the Control Panel.</p>
+        {% endif %}
+    </section>
+</body>
+</html>

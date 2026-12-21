@@ -1,0 +1,139 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  8fdae6fb-0a34-4a12-bef4-9604f66a6767:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: '2026-12-17T09:27:39+00:00'
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            required: true
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 44a69f12-a93c-40b5-83b0-5854ba94420a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-12-17T09:36:42+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: edb44a14-21f4-437a-97d3-2ecb27ce140c # Hero Heading
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a9963d52-159a-459c-8fb6-15bfecc27709
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-12-17T09:36:42+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 3a6181d0-edd8-4848-9586-7ab687697957 # Hero Description
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9cacf380-2463-4543-a83b-631982f71033
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-12-17T09:36:42+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 7c9c5810-9952-4359-8564-175a86a72c4c # Hero Image
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 17ac692b-6d3d-4634-9190-345c41b2a7f0
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-12-17T09:36:42+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 6d40e656-cfca-4186-b390-5f964f800d34 # Button Text
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: bbca0f43-f2ab-4467-9c1b-f2f38d28916f
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-12-17T09:36:42+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: a9f004bf-ab05-47d1-8f24-30ff9d8d551b # Button URL
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7cd56741-a021-4233-bc3f-89865c29fdfb
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: a5ef16c5-11a1-4be4-9b45-c8411623380e
+        userCondition: null
+    thumbFieldKey: null
+handle: heroModule
+hasTitleField: true
+icon: null
+name: 'Hero Module'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

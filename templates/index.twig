@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ entry.title }}</title>
+    <link rel="stylesheet" href="/css/app.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <header class="site-header">
+        <h1 class="heading-page">{{ entry.homeHeading ?: entry.title }}</h1>
+        <a href="{{ url('blog') }}" class="btn-primary px-5 py-2.5 rounded-lg">
+            Blog
+        </a>
+    </header>
+    <main>
+        {% set image = entry.homeImage.one() %}
+        {% if image %}
+            <img src="{{ image.url }}" alt="{{ image.alt ?? image.title }}" class="w-full h-screen object-cover block">
+        {% endif %}
+
+<!-- hero & about -->
+{% for module in entry.pageModule.all() %}
+
+    {% switch module.type.handle %}
+
+        {% case 'heroModule' %}
+            {% include 'module/hero.twig' %}
+
+        {% case 'aboutModule' %}
+            {% include 'module/about.twig' %}
+
+    {% endswitch %}
+
+{% endfor %}
+
+    </main>
+
+</body>
+</html>

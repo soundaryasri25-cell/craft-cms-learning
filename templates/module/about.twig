@@ -1,0 +1,24 @@
+
+<section class="about-section">
+
+    <div class="about-content">
+
+        <h2>{{ module.aboutHeading }}</h2>
+
+        <p>{{ module.aboutDescription }}</p>
+
+        {% if module.aboutButtonText %}
+            <a href="{{ module.aboutButtonUrl }}">
+                {{ module.aboutButtonText }}
+            </a>
+        {% endif %}
+
+    </div>
+
+    {% set image = module.aboutImage.one() %}
+
+    {% if image %}
+        <img src="{{ image.url }}" alt="{{ image.title }}">
+    {% endif %}
+
+</section>

@@ -1,0 +1,8 @@
+baseUrl: $PRIMARY_SITE_URL
+handle: default
+hasUrls: true
+language: en
+name: 'craft cms'
+primary: true
+siteGroup: ba7a1d38-0aa5-4d23-a562-13a79fd1fd0b # craft cms
+sortOrder: 1

@@ -1,0 +1,20 @@
+
+<section class="hero-section">
+
+    <h1>{{ module.heroHeading }}</h1>
+
+    <p>{{ module.heroDescription }}</p>
+
+    {% set image = module.heroImage.one() %}
+
+    {% if image %}
+        <img src="{{ image.url }}" alt="{{ image.title }}">
+    {% endif %}
+
+    {% if module.buttonText %}
+        <a href="{{ module.buttonUrl }}">
+            {{ module.buttonText }}
+        </a>
+    {% endif %}
+
+</section>

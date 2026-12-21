@@ -1,0 +1,39 @@
+columnSuffix: null
+handle: pageModule
+instructions: null
+name: 'Page Module'
+searchable: false
+settings:
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    -
+      __assoc__:
+        -
+          - uid
+          - 7d2e84fb-c60b-4638-b4a0-8ee2faa9fee7 # Hero Module
+        -
+          - group
+          - General
+    -
+      __assoc__:
+        -
+          - uid
+          - ee84a6df-bccf-43c5-839e-2be9f8fb1b86 # About Module
+        -
+          - group
+          - General
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: 50
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: cards
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix
+warning: null
